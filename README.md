@@ -174,7 +174,3 @@ Whereby can send the same message twice, late, or in the wrong order. So every s
 1. **Send people through your own link.** Patients never get the raw Whereby link. They get ours, and it passes through our server first. That one extra step lets us switch a link off, check it belongs to the right person, and show a friendly "this call has ended" page.
 2. **Don't rely on code alone to stop duplicates.** A check in code catches most repeats, but if two copies of the same message arrive at almost the same moment, both can get past it. The database refuses to store the same message twice, so even then it only counts once.
 3. **Decide what you need before picking the tool.** I wrote down what our app needs from any call provider before writing a line of Whereby code. All the Whereby code ended up in one file, so switching providers later means changing that one file.
-
----
-
-**Built with:** Python, FastAPI, Pydantic, SQLModel, PostgreSQL, Alembic, APScheduler, Whereby, Sentry.
